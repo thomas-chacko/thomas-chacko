@@ -1,17 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:111a2b,100:58a6ff&height=230&section=header&text=Thomas%20Chacko&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=crafting%20interfaces%20that%20feel%20effortless&descSize=18&descAlignY=56&descColor=8b949e&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:111a2b,100:58a6ff&height=200&section=header&text=Thomas%20Chacko&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=crafting%20interfaces%20that%20feel%20effortless&descSize=18&descAlignY=60&descColor=8b949e&animation=fadeIn" width="100%" />
 
-<a href="https://thomaschacko.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=Frontend+Developer+from+Kerala+%F0%9F%87%AE%F0%9F%87%B3;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Turning+complex+problems+into+clean+UX;Currently+exploring+System+Design+%26+Backend" alt="Typing intro" />
-</a>
-
-<br/><br/>
+<a href="https://thomaschacko.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=560&height=45&lines=Frontend+Developer+from+Kerala+%F0%9F%87%AE%F0%9F%87%B3;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Turning+complex+problems+into+clean+UX;Currently+exploring+System+Design+%26+Backend" alt="Typing intro" /></a>
 
 <a href="https://thomaschacko.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58a6ff" /></a>
-<a href="https://www.linkedin.com/in/thomas-chacko-7003a9283/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" /></a>
+<a href="https://www.linkedin.com/in/thomas-chacko-7003a9283/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4YTZmZiI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjQgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNHpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" /></a>
 <a href="mailto:thomaschacko180@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></a>
-<img src="https://visitor-badge.laobi.icu/badge?page_id=thomas-chacko.thomas-chacko&left_color=0d1117&right_color=58a6ff&left_text=visitors" />
+
+<img src="https://komarev.com/ghpvc/?username=thomas-chacko&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS&base=1393" alt="Profile views" />
 
 </div>
 
